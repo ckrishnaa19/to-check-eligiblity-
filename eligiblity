@@ -1,0 +1,17 @@
+//chandhni krishna dos
+#include<stdio.h>
+void main()
+{
+    float m,p,c,total;
+    printf("enter your marks in mathematics,physics and chemistry:");
+    scanf("%f%f%f",&m,&p,&c);
+    total=m+p+c;
+    if((m>=60 && p>=50 && c>=40 && total>=200) || (m+p)>=150)
+    {
+        printf("Eligible");
+    }
+    else
+    {
+        printf("Not eligible");
+    }
+}
